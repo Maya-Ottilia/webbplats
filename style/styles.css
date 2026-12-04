@@ -1,0 +1,322 @@
+
+/*Sidans grundinställningar*/
+body {
+    margin: 0;
+    background-color: #b08a6c;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #9e633a;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+
+/*Sidhuvud*/
+
+header {
+    background-color: #44341b;
+    padding: 25px 8%;
+    border-bottom: 1px solid #2f2704;
+    color: #e2bb6c; 
+}
+
+/*Sidans huvudrubrik*/
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin: 0 0 15px 0;
+}
+
+/*Använder Flexbox för att placera navigeringslänkarna.*/
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #f7b275;
+    text-decoration: none;
+    font-size: 15px;
+}
+/*Ändrar länkarnas utseende när muspekaren hålls över dem.*/
+nav a:hover {
+    color: #311e0d;
+    text-decoration: underline;
+}
+
+/*Begränsar innehållets bredd och skapar luft runt det.*/
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 8%;
+}
+
+.aboutecollage {
+    height: 300px;
+    width: 250px;
+}
+
+.aboutecollage img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+/*Använder Flexbox för att placera innehållet på Om mig-sidan.*/
+#aboutmain {
+    display: flex;
+    justify-content: space-evenly;
+}
+/*Placerar fotografierna i en vertikal kolumn.*/
+#bilderspace {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+/*Rubriker*/
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+/*Text*/
+
+p {
+    font-size: 17px;
+    max-width: 650px;
+}
+
+/*Sektioner*/
+
+section {
+    margin-bottom: 90px;
+}
+
+/*Länkar*/
+
+main a {
+    color: #000000;
+}
+
+/*Artikelkort*/
+
+article {
+    background-color: #c9986e;
+    padding: 25px;
+    margin-top: 25px;
+    border: 1px solid #e4b372;
+    border-radius: 5px;
+}
+
+/*Bilder*/
+
+article img {
+    width: 100%;
+    height: auto;
+}
+
+/*Sidfot*/
+
+footer {
+    background-color: #eae4dc;
+    padding: 30px 8%;
+    text-align: center;
+}
+
+footer p {
+    margin: auto;
+    font-size: 14px;
+}
+
+/*Startsidan: klickbara rutor*/
+
+.meny {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.meny a {
+    display: block;
+    background-color: #bfa37d;
+    padding: 35px 25px;
+    text-decoration: none;
+    color: #302a25;
+    border: 1px solid #c2a582;
+    transition: background-color 0.3s,
+        transform 0.3s;
+}
+
+.meny a:hover {
+    background-color: #d0b28a;
+    transform: translateY(-5px);
+}
+
+.meny h3 {
+    margin-top: 0;
+}
+
+.meny p {
+    font-size: 15px;
+}
+
+
+
+
+body {
+    margin: 0;
+    background-color: #d6b576;
+    color: #40352d;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+
+
+
+nav a:hover {
+    color: #7d8064;
+}
+
+.meny {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.meny a {
+    display: block;
+    background-color: #dfc6a9;
+    padding: 45px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #40352d;
+    box-shadow: 0 5px 15px rgba(64, 53, 45, 0.08);
+    transition: transform 0.3s,
+        background-color 0.3s;
+}
+
+.meny a:hover {
+    background-color: #e8cba7;
+    transform: translateY(-5px);
+}
+
+.meny h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+}
+
+.meny p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+
+
+
+/* De tre klickbara rutorna */
+
+.meny a {
+    background-color: rgba(248, 243, 234, 0.95);
+    border-radius: 12px;
+    padding: 35px;
+    color: #40352d;
+    text-decoration: none;
+}
+
+.meny a:hover {
+    background-color: #e8d9c8;
+}
+
+/*light mode*/
+body.dark-mode {
+    background-color: #1c1406;
+    /*barkgrundfärg för dark mode*/
+    color: #c78624;
+    /*textfärg för dark mode*/
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/*dark mode*/
+body.dark-mode main {
+    color: #ba996b;
+    /*textfärg*/
+
+}
+
+body.dark-mode footer {
+    background-color: #261b14;
+    color: #c5b49d;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode .meny a {
+    background-color: #bc8050;
+    border-color: #795728;
+    color: #2c230d;
+    
+}
+body.dark-mode article {
+    background-color: #bc8050;
+    border-color: #795728;
+    color: #0f0b01;
+}
+
+/* Knapp för att växla mellan light mode och dark mode */
+#theme-toggle {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #592b00;
+    color: #e3dac8;
+}
+
+body.dark-mode #theme-toggle {
+    background-color: #a44f00;
+    color: #e3dac8;
+}
+
+/* Mobilanpassning */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 35px 6%;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    h3 {
+        font-size: 23px;
+    }
+
+}
+
+/* Rutorna staplas på mobil */
+@media (max-width: 768px) {
+    .meny {
+        grid-template-columns: 1fr;
+    }
+}
